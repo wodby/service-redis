@@ -5,16 +5,16 @@ title: Redis
 guidance: GUIDANCE.md
 options:
 - version: '8.6'
-  tag: 8.6-r5
-  digest: sha256:f91953e5ad9457211548cfa92fa6a2ea1952bd65a240e0fea326f7aa70ab0c27
+  tag: 8.6-r6
+  digest: sha256:bec5d5b80274353b4b47826af355202cdc0dd500bcbc85552eb87e33690af3c3
   eol: '2026-11-25T00:00:00+00:00'
 - version: '8.4'
-  tag: 8.4-r5
-  digest: sha256:ec8ca2c269891dc0f0f610ff6d581f44ce173cc36363d273eef31867703bcf8b
+  tag: 8.4-r6
+  digest: sha256:fb36a0d1298befa55b62c12e0cc5fa2333e6310f65d8815998dd127b21329ffc
   eol: '2026-08-10T00:00:00+00:00'
 - version: '8.2'
-  tag: 8.2-r5
-  digest: sha256:8e2d7bef516c1f2a6ad08380e75b6148f19d07e1476c02c5cbc124847475a8f5
+  tag: 8.2-r6
+  digest: sha256:4218717c89f3c81b13da8977bb119fb01bdb97e7a71acd5c175dbaf5e2382bbd
   eol: '2030-09-01T00:00:00+00:00'
 endpoints:
 - name: redis
