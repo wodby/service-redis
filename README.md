@@ -19,7 +19,7 @@ configuration for Redis.
 | --- | --- |
 | Service name | `redis` |
 | Type | Datastore |
-| Versions | `8.6` by default; also available: `8.4`, `8.2` |
+| Versions | `8.12` by default; also available: `8.10`, `8.8`, `8.6`, `8.4`, `8.2` |
 | Workloads | `main` (StatefulSet), primary |
 | Containers | `redis` using `wodby/redis` |
 | Endpoints | `redis`: TCP 6379 |
