@@ -5,26 +5,26 @@ title: Redis
 guidance: GUIDANCE.md
 options:
 - version: '8.12'
-  tag: 8.12-r7
-  digest: sha256:4a5e3c31e2fa05fd0715be570bb6bbf3a8605870c632d5ba6472e40f15f2a227
+  tag: 8.12-r8
+  digest: sha256:3cdc689a79cfbb804e027ae7fbeaa8b9e4e164deb5ad699ecb8321da839e9429
 - version: '8.10'
-  tag: 8.10-r7
-  digest: sha256:04ec5e66ecec7c846fb9c8279bcfb7ee177f493e98ef361416c8fec04bd051fe
+  tag: 8.10-r8
+  digest: sha256:908d7f79bcde90a936b8f88a1e8805dd7326b4cf1b99decedd026c8a5aa54e2e
 - version: '8.8'
-  tag: 8.8-r7
-  digest: sha256:ed05fb3c7bc0fa14d55b435fdd4eb8afd109a4b3979bb5822d0335952cdf1748
+  tag: 8.8-r8
+  digest: sha256:08133afae479c6eddada0b148762650974a081cd6712def1f241649996a76c1b
   eol: '2027-01-29T00:00:00+00:00'
 - version: '8.6'
-  tag: 8.6-r7
-  digest: sha256:981ad250033edf7d55c730626d4f295b36be6ffe245c7e83e948389995223681
+  tag: 8.6-r8
+  digest: sha256:84c938e117e4937f08b0666aabb1ab3f9f1922753da7852141324c92e1e63039
   eol: '2026-11-25T00:00:00+00:00'
 - version: '8.4'
-  tag: 8.4-r7
-  digest: sha256:9102b3359e9a8c2b0ced7996118db5770774c88619dcfaa65a83e848e44f51b7
+  tag: 8.4-r8
+  digest: sha256:4379227280d3337d2f5fa8dc1b7f638cdb8c30fd845a48fa8c24ec3212aac4d5
   eol: '2026-08-10T00:00:00+00:00'
 - version: '8.2'
-  tag: 8.2-r7
-  digest: sha256:5e5470d69be94956a2ee22e0193a03cc15a3035fab9b21d6820cbb4bfa701e62
+  tag: 8.2-r8
+  digest: sha256:50cfdf3faeeb6bff3fd583be812aee68f97fe56f550707c2cbe84967c9777e90
   eol: '2030-09-01T00:00:00+00:00'
 endpoints:
 - name: redis
